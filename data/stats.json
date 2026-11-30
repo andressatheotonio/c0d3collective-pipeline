@@ -1,0 +1,40 @@
+{
+  "last_updated": "2026-11-30T18:57:13Z",
+  "total": 28196,
+  "with_rating": 22727,
+  "rating_pct": 80.6,
+  "with_tags": 13329,
+  "tags_pct": 47.3,
+  "by_platform": {
+    "codeforces": {
+      "total": 11549,
+      "with_rating": 11194,
+      "estimated": 180,
+      "with_tags": 11369
+    },
+    "atcoder": {
+      "total": 10045,
+      "with_rating": 4931,
+      "estimated": 10045,
+      "with_tags": 5
+    },
+    "kattis": {
+      "total": 6602,
+      "with_rating": 6602,
+      "estimated": 6602,
+      "with_tags": 1955
+    }
+  },
+  "runs": [
+    {
+      "date": "2026-11-30",
+      "total_after": 28196,
+      "added": {
+        "total": 50,
+        "codeforces": 8,
+        "atcoder": 34,
+        "kattis": 8
+      }
+    }
+  ]
+}

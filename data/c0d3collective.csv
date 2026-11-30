@@ -28145,3 +28145,53 @@ kattis_zyxab,kattis,zyxab,Zyxab,https://open.kattis.com/problems/zyxab,,1.4,920.
 kattis_tharasofnun,kattis,tharasofnun,Þarasöfnun,https://open.kattis.com/problems/tharasofnun,,1.9,1070.0,,,2026-11-27T01:08:39.234761,True
 kattis_thjarki,kattis,thjarki,Þjarki,https://open.kattis.com/problems/thjarki,,1.3,890.0,,,2026-11-27T01:08:39.234801,True
 kattis_matryoshka,kattis,matryoshka,Матрёшка,https://open.kattis.com/problems/matryoshka,,5.1,2029.9999999999998,,,2026-11-27T01:08:39.234842,True
+codeforces_2292H,codeforces,2292H,Missed Call,https://codeforces.com/problemset/problem/2292/H,dp|graphs|trees,,,276.0,2292,2026-11-30T18:55:18.279314,False
+codeforces_2292G,codeforces,2292G,Soft Memories,https://codeforces.com/problemset/problem/2292/G,greedy|sortings,,,714.0,2292,2026-11-30T18:55:18.279331,False
+codeforces_2292F,codeforces,2292F,Pink-Black,https://codeforces.com/problemset/problem/2292/F,constructive algorithms|dfs and similar|dsu|graphs,,,991.0,2292,2026-11-30T18:55:18.279335,False
+codeforces_2292E,codeforces,2292E,Blush,https://codeforces.com/problemset/problem/2292/E,binary search|bitmasks|greedy|math,,,2301.0,2292,2026-11-30T18:55:18.279340,False
+codeforces_2292D,codeforces,2292D,Unexpected Precipitation,https://codeforces.com/problemset/problem/2292/D,dp|games,,,5625.0,2292,2026-11-30T18:55:18.279342,False
+codeforces_2292C,codeforces,2292C,Finding Shapes in the Clouds,https://codeforces.com/problemset/problem/2292/C,constructive algorithms|strings,,,8581.0,2292,2026-11-30T18:55:18.279345,False
+codeforces_2292B,codeforces,2292B,Grapefruit Juice,https://codeforces.com/problemset/problem/2292/B,greedy|sortings,,,11374.0,2292,2026-11-30T18:55:18.279347,False
+codeforces_2292A,codeforces,2292A,Picnic for Two,https://codeforces.com/problemset/problem/2292/A,implementation|math,,,13349.0,2292,2026-11-30T18:55:18.279353,False
+atcoder_abc486_a,atcoder,abc486_a,A. Phonetic Alphabet ,https://atcoder.jp/contests/abc486/tasks/abc486_a,strings|greedy|implementation,-786.0,800.0,8912.0,abc486,2026-11-30T18:55:19.028541,True
+atcoder_abc486_b,atcoder,abc486_b,B. Player Substitution,https://atcoder.jp/contests/abc486/tasks/abc486_b,,-425.0,902.5,8371.0,abc486,2026-11-30T18:55:19.028545,True
+atcoder_abc486_c,atcoder,abc486_c,C. Skip Lighting,https://atcoder.jp/contests/abc486/tasks/abc486_c,,149.0,1304.3,7270.0,abc486,2026-11-30T18:55:19.028546,True
+atcoder_abc486_d,atcoder,abc486_d,D. Monsters,https://atcoder.jp/contests/abc486/tasks/abc486_d,greedy|math|sortings,676.0,1673.2,5090.0,abc486,2026-11-30T18:55:19.028548,True
+atcoder_abc486_e,atcoder,abc486_e,E. Increasing Walk,https://atcoder.jp/contests/abc486/tasks/abc486_e,,1208.0,2045.6,2674.0,abc486,2026-11-30T18:55:19.028549,True
+atcoder_abc486_f,atcoder,abc486_f,F. Increasing Diversity,https://atcoder.jp/contests/abc486/tasks/abc486_f,greedy|implementation|strings,2149.0,2704.3,479.0,abc486,2026-11-30T18:55:19.028551,True
+atcoder_abc486_g,atcoder,abc486_g,G. Automaton Testing,https://atcoder.jp/contests/abc486/tasks/abc486_g,,2573.0,3001.1,126.0,abc486,2026-11-30T18:55:19.028552,True
+atcoder_ahc075_a,atcoder,ahc075_a,A. Testcase Generation,https://atcoder.jp/contests/ahc075/tasks/ahc075_a,binary search|constructive algorithms|data structures|greedy|sortings|two pointers,3808.0,3500.0,456.0,ahc075,2026-11-30T18:55:19.029527,True
+atcoder_awc0210_a,atcoder,awc0210_a,A. Lucky Number,https://atcoder.jp/contests/awc0210/tasks/awc0210_a,,,,232.0,awc0210,2026-11-30T18:55:19.033542,True
+atcoder_awc0210_b,atcoder,awc0210_b,B. Bonfire Strength,https://atcoder.jp/contests/awc0210/tasks/awc0210_b,,,,211.0,awc0210,2026-11-30T18:55:19.033543,True
+atcoder_awc0210_c,atcoder,awc0210_c,C. Card Concatenation,https://atcoder.jp/contests/awc0210/tasks/awc0210_c,,,,206.0,awc0210,2026-11-30T18:55:19.033545,True
+atcoder_awc0210_d,atcoder,awc0210_d,D. Operation Log of the Rotating Stage,https://atcoder.jp/contests/awc0210/tasks/awc0210_d,,,,154.0,awc0210,2026-11-30T18:55:19.033548,True
+atcoder_awc0210_e,atcoder,awc0210_e,E. Relief Stations Supporting from Two Directions,https://atcoder.jp/contests/awc0210/tasks/awc0210_e,,,,90.0,awc0210,2026-11-30T18:55:19.033549,True
+atcoder_awc0211_a,atcoder,awc0211_a,A. Leftover New Year's Gift Money,https://atcoder.jp/contests/awc0211/tasks/awc0211_a,binary search|data structures|greedy|sortings|two pointers,,,161.0,awc0211,2026-11-30T18:55:19.033552,True
+atcoder_awc0211_b,atcoder,awc0211_b,B. Clock Photo Without a Date,https://atcoder.jp/contests/awc0211/tasks/awc0211_b,,,,141.0,awc0211,2026-11-30T18:55:19.033553,True
+atcoder_awc0211_c,atcoder,awc0211_c,C. Student Council Agenda Voting,https://atcoder.jp/contests/awc0211/tasks/awc0211_c,,,,118.0,awc0211,2026-11-30T18:55:19.033555,True
+atcoder_awc0211_d,atcoder,awc0211_d,D. Entrance Guidance from Two Lines,https://atcoder.jp/contests/awc0211/tasks/awc0211_d,,,,102.0,awc0211,2026-11-30T18:55:19.033556,True
+atcoder_awc0211_e,atcoder,awc0211_e,E. Cutting in Line at the Parking Lot,https://atcoder.jp/contests/awc0211/tasks/awc0211_e,,,,73.0,awc0211,2026-11-30T18:55:19.033558,True
+atcoder_joi2027_yo2_a,atcoder,joi2027_yo2_a,A. 正三角形 (Equilateral Triangle),https://atcoder.jp/contests/joi2027yo2/tasks/joi2027_yo2_a,,,,46.0,joi2027yo2,2026-11-30T18:55:19.036321,True
+atcoder_joi2027_yo2_b,atcoder,joi2027_yo2_b,B. お土産配布計画 (Souvenir Plan),https://atcoder.jp/contests/joi2027yo2/tasks/joi2027_yo2_b,,,,36.0,joi2027yo2,2026-11-30T18:55:19.036352,True
+atcoder_joi2027_yo2_c,atcoder,joi2027_yo2_c,C. 鉄道旅行 5 (Railway Trip 5),https://atcoder.jp/contests/joi2027yo2/tasks/joi2027_yo2_c,,,,38.0,joi2027yo2,2026-11-30T18:55:19.036354,True
+atcoder_joi2027_yo2_d,atcoder,joi2027_yo2_d,D. 慎重な怪盗 (Cautious Thief),https://atcoder.jp/contests/joi2027yo2/tasks/joi2027_yo2_d,,,,31.0,joi2027yo2,2026-11-30T18:55:19.036355,True
+atcoder_joi2027_yo2_e,atcoder,joi2027_yo2_e,E. 家庭菜園の展覧会 (Exhibition of Vegetables),https://atcoder.jp/contests/joi2027yo2/tasks/joi2027_yo2_e,,,,16.0,joi2027yo2,2026-11-30T18:55:19.036356,True
+atcoder_joi2027_yo2_f,atcoder,joi2027_yo2_f,F. 魚 4 (Fish 4),https://atcoder.jp/contests/joi2027yo2/tasks/joi2027_yo2_f,,,,7.0,joi2027yo2,2026-11-30T18:55:19.036358,True
+atcoder_ycpc2026_a,atcoder,ycpc2026_a,"A. Good Bye, A527!",https://atcoder.jp/contests/ycpc2026/tasks/ycpc2026_a,,,,50.0,ycpc2026,2026-11-30T18:55:19.040857,True
+atcoder_ycpc2026_b,atcoder,ycpc2026_b,B. X XOR XZ,https://atcoder.jp/contests/ycpc2026/tasks/ycpc2026_b,,,,42.0,ycpc2026,2026-11-30T18:55:19.040859,True
+atcoder_ycpc2026_c,atcoder,ycpc2026_c,C. 마지막 치팅,https://atcoder.jp/contests/ycpc2026/tasks/ycpc2026_c,,,,39.0,ycpc2026,2026-11-30T18:55:19.040860,True
+atcoder_ycpc2026_d,atcoder,ycpc2026_d,D. 매직 덱,https://atcoder.jp/contests/ycpc2026/tasks/ycpc2026_d,,,,18.0,ycpc2026,2026-11-30T18:55:19.040862,True
+atcoder_ycpc2026_e,atcoder,ycpc2026_e,E. 벼락치기 고수가 될 거야!,https://atcoder.jp/contests/ycpc2026/tasks/ycpc2026_e,,,,27.0,ycpc2026,2026-11-30T18:55:19.040863,True
+atcoder_ycpc2026_f,atcoder,ycpc2026_f,F. 정렬수의 합,https://atcoder.jp/contests/ycpc2026/tasks/ycpc2026_f,,,,20.0,ycpc2026,2026-11-30T18:55:19.040864,True
+atcoder_ycpc2026_g,atcoder,ycpc2026_g,G. 마지막 변론,https://atcoder.jp/contests/ycpc2026/tasks/ycpc2026_g,,,,20.0,ycpc2026,2026-11-30T18:55:19.040865,True
+atcoder_ycpc2026_h,atcoder,ycpc2026_h,H. 쌀 도둑,https://atcoder.jp/contests/ycpc2026/tasks/ycpc2026_h,,,,5.0,ycpc2026,2026-11-30T18:55:19.040866,True
+atcoder_ycpc2026_i,atcoder,ycpc2026_i,I. 수열과 쿼리,https://atcoder.jp/contests/ycpc2026/tasks/ycpc2026_i,,,,5.0,ycpc2026,2026-11-30T18:55:19.040868,True
+atcoder_ycpc2026_j,atcoder,ycpc2026_j,J. 숫자 슬라임,https://atcoder.jp/contests/ycpc2026/tasks/ycpc2026_j,,,,5.0,ycpc2026,2026-11-30T18:55:19.040869,True
+kattis_ffffffloats,kattis,ffffffloats,Ffffffloats!,https://open.kattis.com/problems/ffffffloats,,5.3,2090.0,,,2026-11-30T18:55:49.406980,True
+kattis_floatbs1,kattis,floatbs1,Floating-Point BS 1,https://open.kattis.com/problems/floatbs1,,5.6,2180.0,,,2026-11-30T18:55:50.623705,True
+kattis_floatbs2,kattis,floatbs2,Floating-Point BS 2,https://open.kattis.com/problems/floatbs2,,6.4,2420.0,,,2026-11-30T18:55:50.623750,True
+kattis_floatperm1,kattis,floatperm1,Floating-Point Permutation 1,https://open.kattis.com/problems/floatperm1,constructive algorithms|greedy|implementation|math,5.2,2060.0,,,2026-11-30T18:55:50.623830,True
+kattis_floatperm2,kattis,floatperm2,Floating-Point Permutation 2,https://open.kattis.com/problems/floatperm2,constructive algorithms|greedy|implementation|math,6.4,2420.0,,,2026-11-30T18:55:50.623870,True
+kattis_floatperm3,kattis,floatperm3,Floating-Point Permutation 3,https://open.kattis.com/problems/floatperm3,constructive algorithms|greedy|implementation|math,6.0,2300.0,,,2026-11-30T18:55:50.623909,True
+kattis_floatperm4,kattis,floatperm4,Floating-Point Permutation 4,https://open.kattis.com/problems/floatperm4,constructive algorithms|greedy|implementation|math,5.9,2270.0,,,2026-11-30T18:55:50.623947,True
+kattis_floatsum,kattis,floatsum,Floating-Point Range Sums,https://open.kattis.com/problems/floatsum,,7.0,2600.0,,,2026-11-30T18:55:50.623991,True
