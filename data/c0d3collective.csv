@@ -28195,3 +28195,55 @@ kattis_floatperm2,kattis,floatperm2,Floating-Point Permutation 2,https://open.ka
 kattis_floatperm3,kattis,floatperm3,Floating-Point Permutation 3,https://open.kattis.com/problems/floatperm3,constructive algorithms|greedy|implementation|math,6.0,2300.0,,,2026-11-30T18:55:50.623909,True
 kattis_floatperm4,kattis,floatperm4,Floating-Point Permutation 4,https://open.kattis.com/problems/floatperm4,constructive algorithms|greedy|implementation|math,5.9,2270.0,,,2026-11-30T18:55:50.623947,True
 kattis_floatsum,kattis,floatsum,Floating-Point Range Sums,https://open.kattis.com/problems/floatsum,,7.0,2600.0,,,2026-11-30T18:55:50.623991,True
+codeforces_2294F,codeforces,2294F,Homecoming,https://codeforces.com/problemset/problem/2294/F,dfs and similar|dp|implementation|trees,,,169.0,2294,2026-12-07T18:58:51.040128,False
+codeforces_2294E,codeforces,2294E,Magnetic,https://codeforces.com/problemset/problem/2294/E,constructive algorithms|dfs and similar|dp|graphs|greedy|shortest paths|trees,,,516.0,2294,2026-12-07T18:58:51.040151,False
+codeforces_2294D,codeforces,2294D,Drama,https://codeforces.com/problemset/problem/2294/D,bitmasks|brute force|dfs and similar|dp,,,2024.0,2294,2026-12-07T18:58:51.040155,False
+codeforces_2294C,codeforces,2294C,Double Split Experiment,https://codeforces.com/problemset/problem/2294/C,brute force|data structures|math,,,6205.0,2294,2026-12-07T18:58:51.040158,False
+codeforces_2294B,codeforces,2294B,Koshary II,https://codeforces.com/problemset/problem/2294/B,constructive algorithms|math,,,9234.0,2294,2026-12-07T18:58:51.040161,False
+codeforces_2294A,codeforces,2294A,Domino String,https://codeforces.com/problemset/problem/2294/A,greedy,,,10749.0,2294,2026-12-07T18:58:51.040166,False
+atcoder_abc487_a,atcoder,abc487_a,A. Inch,https://atcoder.jp/contests/abc487/tasks/abc487_a,,-777.0,800.0,9650.0,abc487,2026-12-07T18:58:52.726128,True
+atcoder_abc487_b,atcoder,abc487_b,B. D/vided by 2,https://atcoder.jp/contests/abc487/tasks/abc487_b,,-91.0,1136.3,8504.0,abc487,2026-12-07T18:58:52.726132,True
+atcoder_abc487_c,atcoder,abc487_c,C. Melonpan,https://atcoder.jp/contests/abc487/tasks/abc487_c,,511.0,1557.7,6239.0,abc487,2026-12-07T18:58:52.726133,True
+atcoder_abc487_d,atcoder,abc487_d,D. Two stamps,https://atcoder.jp/contests/abc487/tasks/abc487_d,data structures|dfs and similar|graphs|implementation,1200.0,2040.0,2988.0,abc487,2026-12-07T18:58:52.726135,True
+atcoder_abc487_e,atcoder,abc487_e,E. D//v//sible,https://atcoder.jp/contests/abc487/tasks/abc487_e,,1527.0,2268.8999999999996,1787.0,abc487,2026-12-07T18:58:52.726136,True
+atcoder_abc487_f,atcoder,abc487_f,F. Uninchet,https://atcoder.jp/contests/abc487/tasks/abc487_f,,1723.0,2406.1000000000004,1160.0,abc487,2026-12-07T18:58:52.726138,True
+atcoder_abc487_g,atcoder,abc487_g,G. D///v///s///ble,https://atcoder.jp/contests/abc487/tasks/abc487_g,,2294.0,2805.8,263.0,abc487,2026-12-07T18:58:52.726139,True
+atcoder_awc0212_a,atcoder,awc0212_a,A. Marks on Meshing Gears,https://atcoder.jp/contests/awc0212/tasks/awc0212_a,,,,163.0,awc0212,2026-12-07T18:58:52.731498,True
+atcoder_awc0212_b,atcoder,awc0212_b,B. Shooting Positions of a Back-and-Forth Camera,https://atcoder.jp/contests/awc0212/tasks/awc0212_b,,,,146.0,awc0212,2026-12-07T18:58:52.731499,True
+atcoder_awc0212_c,atcoder,awc0212_c,C. Monsters and Area Attacks,https://atcoder.jp/contests/awc0212/tasks/awc0212_c,,,,139.0,awc0212,2026-12-07T18:58:52.731501,True
+atcoder_awc0212_d,atcoder,awc0212_d,D. Species Encountered on the Nature Observation Tour,https://atcoder.jp/contests/awc0212/tasks/awc0212_d,,,,123.0,awc0212,2026-12-07T18:58:52.731502,True
+atcoder_awc0212_e,atcoder,awc0212_e,E. Extraction with Spacing Between Characters,https://atcoder.jp/contests/awc0212/tasks/awc0212_e,,,,65.0,awc0212,2026-12-07T18:58:52.731503,True
+atcoder_awc0213_a,atcoder,awc0213_a,A. Gasoline and a Journey,https://atcoder.jp/contests/awc0213/tasks/awc0213_a,,,,177.0,awc0213,2026-12-07T18:58:52.731506,True
+atcoder_awc0213_b,atcoder,awc0213_b,B. Light Traveling Through a Mirror Board,https://atcoder.jp/contests/awc0213/tasks/awc0213_b,,,,132.0,awc0213,2026-12-07T18:58:52.731508,True
+atcoder_awc0213_c,atcoder,awc0213_c,C. Timing to Cross the Road,https://atcoder.jp/contests/awc0213/tasks/awc0213_c,,,,123.0,awc0213,2026-12-07T18:58:52.731511,True
+atcoder_awc0213_d,atcoder,awc0213_d,D. Smallest Number to Make the Product a Perfect Square,https://atcoder.jp/contests/awc0213/tasks/awc0213_d,brute force|implementation|math,,,124.0,awc0213,2026-12-07T18:58:52.731513,True
+atcoder_awc0213_e,atcoder,awc0213_e,E. Folding Paper Tape,https://atcoder.jp/contests/awc0213/tasks/awc0213_e,brute force,,,85.0,awc0213,2026-12-07T18:58:52.731514,True
+atcoder_awc0214_a,atcoder,awc0214_a,A. Scaling While Preserving Aspect Ratio,https://atcoder.jp/contests/awc0214/tasks/awc0214_a,,,,166.0,awc0214,2026-12-07T18:58:52.731516,True
+atcoder_awc0214_b,atcoder,awc0214_b,B. Keys to the Double Locker,https://atcoder.jp/contests/awc0214/tasks/awc0214_b,,,,142.0,awc0214,2026-12-07T18:58:52.731517,True
+atcoder_awc0214_c,atcoder,awc0214_c,C. Team Formation and Dangerous Combinations,https://atcoder.jp/contests/awc0214/tasks/awc0214_c,sortings,,,115.0,awc0214,2026-12-07T18:58:52.731518,True
+atcoder_awc0214_d,atcoder,awc0214_d,D. Number of Suspension Rules,https://atcoder.jp/contests/awc0214/tasks/awc0214_d,,,,109.0,awc0214,2026-12-07T18:58:52.731519,True
+atcoder_awc0214_e,atcoder,awc0214_e,E. Range of Road Speed Limits,https://atcoder.jp/contests/awc0214/tasks/awc0214_e,,,,88.0,awc0214,2026-12-07T18:58:52.731521,True
+atcoder_awc0215_a,atcoder,awc0215_a,A. Light Through the Gap,https://atcoder.jp/contests/awc0215/tasks/awc0215_a,,,,149.0,awc0215,2026-12-07T18:58:52.731522,True
+atcoder_awc0215_b,atcoder,awc0215_b,B. Cargo and Cart Travel Log,https://atcoder.jp/contests/awc0215/tasks/awc0215_b,,,,136.0,awc0215,2026-12-07T18:58:52.731523,True
+atcoder_awc0215_c,atcoder,awc0215_c,C. Cake Division,https://atcoder.jp/contests/awc0215/tasks/awc0215_c,,,,130.0,awc0215,2026-12-07T18:58:52.731524,True
+atcoder_awc0215_d,atcoder,awc0215_d,D. Fireworks Ignition Time,https://atcoder.jp/contests/awc0215/tasks/awc0215_d,,,,112.0,awc0215,2026-12-07T18:58:52.731525,True
+atcoder_awc0215_e,atcoder,awc0215_e,E. Switching Cost of Circular Lighting,https://atcoder.jp/contests/awc0215/tasks/awc0215_e,,,,21.0,awc0215,2026-12-07T18:58:52.731527,True
+atcoder_awc0216_a,atcoder,awc0216_a,A. Choosing Dishes,https://atcoder.jp/contests/awc0216/tasks/awc0216_a,math|matrices,,,150.0,awc0216,2026-12-07T18:58:52.731534,True
+atcoder_awc0216_b,atcoder,awc0216_b,B. Go Board Rows,https://atcoder.jp/contests/awc0216/tasks/awc0216_b,,,,140.0,awc0216,2026-12-07T18:58:52.731536,True
+atcoder_awc0216_c,atcoder,awc0216_c,C. Single-Character Error Correcting Code,https://atcoder.jp/contests/awc0216/tasks/awc0216_c,,,,122.0,awc0216,2026-12-07T18:58:52.731537,True
+atcoder_awc0216_d,atcoder,awc0216_d,D. Transferring Between Stations on Vertical and Horizontal Lines,https://atcoder.jp/contests/awc0216/tasks/awc0216_d,,,,107.0,awc0216,2026-12-07T18:58:52.731538,True
+atcoder_awc0216_e,atcoder,awc0216_e,E. Parts to Suspend a Model,https://atcoder.jp/contests/awc0216/tasks/awc0216_e,,,,55.0,awc0216,2026-12-07T18:58:52.731540,True
+kattis_100nuggetchallenge,kattis,100nuggetchallenge,100 Nugget Challenge,https://open.kattis.com/problems/100nuggetchallenge,,2.0,1100.0,,,2026-12-07T18:58:54.279299,True
+kattis_myrtunnlarna,kattis,myrtunnlarna,Ant Tunnels,https://open.kattis.com/problems/myrtunnlarna,data structures,3.4,1520.0,,,2026-12-07T18:58:57.100556,True
+kattis_bytenibatan,kattis,bytenibatan,Bartering in Batan,https://open.kattis.com/problems/bytenibatan,,2.7,1310.0,,,2026-12-07T18:59:01.810890,True
+kattis_kopakakor,kattis,kopakakor,Buying Cookies,https://open.kattis.com/problems/kopakakor,,4.7,1910.0,,,2026-12-07T18:59:07.573604,True
+kattis_middagsoptimering,kattis,middagsoptimering,Dinner Optimization,https://open.kattis.com/problems/middagsoptimering,,3.3,1490.0,,,2026-12-07T18:59:17.880664,True
+kattis_hittanemo,kattis,hittanemo,Finding Nemo,https://open.kattis.com/problems/hittanemo,,1.3,890.0,,,2026-12-07T18:59:28.024119,True
+kattis_pennspar,kattis,pennspar,Pen Traces,https://open.kattis.com/problems/pennspar,,1.5,950.0,,,2026-12-07T19:00:01.408354,True
+kattis_uppskjutnaproblem,kattis,uppskjutnaproblem,Postponed Problems,https://open.kattis.com/problems/uppskjutnaproblem,,4.5,1850.0,,,2026-12-07T19:00:04.119552,True
+kattis_kompasskoden,kattis,kompasskoden,The Compass Code,https://open.kattis.com/problems/kompasskoden,,1.4,920.0,,,2026-12-07T19:00:20.496633,True
+kattis_thegang,kattis,thegang,The Gang,https://open.kattis.com/problems/thegang,,5.1,2029.9999999999998,,,2026-12-07T19:00:20.497268,True
+kattis_mellanchefen,kattis,mellanchefen,The Middle Manager,https://open.kattis.com/problems/mellanchefen,,3.3,1490.0,,,2026-12-07T19:00:20.498079,True
+kattis_muggmagikern,kattis,muggmagikern,The Mug Magician,https://open.kattis.com/problems/muggmagikern,,2.6,1280.0,,,2026-12-07T19:00:20.498111,True
+kattis_tingstarningar,kattis,tingstarningar,Ting's Dice,https://open.kattis.com/problems/tingstarningar,,2.9,1370.0,,,2026-12-07T19:00:21.944888,True
+kattis_vattenparksbyggare,kattis,vattenparksbyggare,Water Park Builder,https://open.kattis.com/problems/vattenparksbyggare,,3.0,1400.0,,,2026-12-07T19:00:27.854119,True

@@ -1,28 +1,28 @@
 {
-  "last_updated": "2026-11-30T18:57:13Z",
-  "total": 28196,
-  "with_rating": 22727,
-  "rating_pct": 80.6,
-  "with_tags": 13329,
-  "tags_pct": 47.3,
+  "last_updated": "2026-12-07T19:01:01Z",
+  "total": 28248,
+  "with_rating": 22748,
+  "rating_pct": 80.5,
+  "with_tags": 13341,
+  "tags_pct": 47.2,
   "by_platform": {
     "codeforces": {
-      "total": 11549,
+      "total": 11555,
       "with_rating": 11194,
       "estimated": 180,
-      "with_tags": 11369
+      "with_tags": 11375
     },
     "atcoder": {
-      "total": 10045,
-      "with_rating": 4931,
-      "estimated": 10045,
-      "with_tags": 5
+      "total": 10077,
+      "with_rating": 4938,
+      "estimated": 10077,
+      "with_tags": 10
     },
     "kattis": {
-      "total": 6602,
-      "with_rating": 6602,
-      "estimated": 6602,
-      "with_tags": 1955
+      "total": 6616,
+      "with_rating": 6616,
+      "estimated": 6616,
+      "with_tags": 1956
     }
   },
   "runs": [
@@ -34,6 +34,16 @@
         "codeforces": 8,
         "atcoder": 34,
         "kattis": 8
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "total_after": 28248,
+      "added": {
+        "total": 52,
+        "codeforces": 6,
+        "atcoder": 32,
+        "kattis": 14
       }
     }
   ]
