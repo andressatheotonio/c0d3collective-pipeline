@@ -28247,3 +28247,77 @@ kattis_mellanchefen,kattis,mellanchefen,The Middle Manager,https://open.kattis.c
 kattis_muggmagikern,kattis,muggmagikern,The Mug Magician,https://open.kattis.com/problems/muggmagikern,,2.6,1280.0,,,2026-12-07T19:00:20.498111,True
 kattis_tingstarningar,kattis,tingstarningar,Ting's Dice,https://open.kattis.com/problems/tingstarningar,,2.9,1370.0,,,2026-12-07T19:00:21.944888,True
 kattis_vattenparksbyggare,kattis,vattenparksbyggare,Water Park Builder,https://open.kattis.com/problems/vattenparksbyggare,,3.0,1400.0,,,2026-12-07T19:00:27.854119,True
+codeforces_2296M,codeforces,2296M,Matching Skies,https://codeforces.com/problemset/problem/2296/M,constructive algorithms,,,84.0,2296,2026-12-15T01:16:49.041680,False
+codeforces_2296L,codeforces,2296L,Library of Infinity,https://codeforces.com/problemset/problem/2296/L,,,,15.0,2296,2026-12-15T01:16:49.041700,True
+codeforces_2296K,codeforces,2296K,Kirino's Patrol,https://codeforces.com/problemset/problem/2296/K,data structures|dp|geometry,,,18.0,2296,2026-12-15T01:16:49.041704,False
+codeforces_2296J,codeforces,2296J,Janus's Lock,https://codeforces.com/problemset/problem/2296/J,bitmasks|dp|math|sortings,,,15.0,2296,2026-12-15T01:16:49.041707,False
+codeforces_2296I,codeforces,2296I,Ice Skating,https://codeforces.com/problemset/problem/2296/I,binary search|dp|two pointers,,,141.0,2296,2026-12-15T01:16:49.041709,False
+codeforces_2296H,codeforces,2296H,Hannibal's Hammocks,https://codeforces.com/problemset/problem/2296/H,geometry|implementation,,,173.0,2296,2026-12-15T01:16:49.041712,False
+codeforces_2296G,codeforces,2296G,Garland Giveaway,https://codeforces.com/problemset/problem/2296/G,data structures|dfs and similar|graphs|greedy|math|number theory|trees,,,357.0,2296,2026-12-15T01:16:49.041714,False
+codeforces_2296F,codeforces,2296F,Final Answer,https://codeforces.com/problemset/problem/2296/F,games|math|probabilities,,,608.0,2296,2026-12-15T01:16:49.041724,False
+codeforces_2296E,codeforces,2296E,Enchanted Typewriter,https://codeforces.com/problemset/problem/2296/E,strings,,,732.0,2296,2026-12-15T01:16:49.041727,False
+codeforces_2296D,codeforces,2296D,DevOps Best Practices 2,https://codeforces.com/problemset/problem/2296/D,data structures,,,920.0,2296,2026-12-15T01:16:49.041729,False
+codeforces_2296C,codeforces,2296C,Cactus Oracle,https://codeforces.com/problemset/problem/2296/C,interactive|trees,,,15.0,2296,2026-12-15T01:16:49.041731,False
+codeforces_2296B,codeforces,2296B,Broken Log,https://codeforces.com/problemset/problem/2296/B,binary search|brute force|dfs and similar|graphs|math|number theory,,,126.0,2296,2026-12-15T01:16:49.041733,False
+codeforces_2296A,codeforces,2296A,Arcade Lights,https://codeforces.com/problemset/problem/2296/A,bitmasks|greedy,,,522.0,2296,2026-12-15T01:16:49.041735,False
+codeforces_2295G,codeforces,2295G,Shortest Statement Ever,https://codeforces.com/problemset/problem/2295/G,combinatorics|math|number theory,,,735.0,2295,2026-12-15T01:16:49.041737,False
+codeforces_2295F,codeforces,2295F,Monkey Jumps,https://codeforces.com/problemset/problem/2295/F,binary search|dfs and similar|graphs|implementation|shortest paths|two pointers,,,1526.0,2295,2026-12-15T01:16:49.041738,False
+codeforces_2295E,codeforces,2295E,Division Path,https://codeforces.com/problemset/problem/2295/E,dp|graphs,,,5099.0,2295,2026-12-15T01:16:49.041740,False
+codeforces_2295D,codeforces,2295D,Big Jumps,https://codeforces.com/problemset/problem/2295/D,bitmasks|constructive algorithms,,,8101.0,2295,2026-12-15T01:16:49.041742,False
+codeforces_2295C,codeforces,2295C,Tedious Problem,https://codeforces.com/problemset/problem/2295/C,dp|greedy,,,12094.0,2295,2026-12-15T01:16:49.041743,False
+codeforces_2295B,codeforces,2295B,Banana Boxes,https://codeforces.com/problemset/problem/2295/B,implementation|math|sortings,,,14789.0,2295,2026-12-15T01:16:49.041744,False
+codeforces_2295A,codeforces,2295A,Keys and Lockers,https://codeforces.com/problemset/problem/2295/A,implementation|math,,,17564.0,2295,2026-12-15T01:16:49.041746,False
+codeforces_2293F,codeforces,2293F,Minus 1 and Minus 2,https://codeforces.com/problemset/problem/2293/F,data structures,,,45.0,2293,2026-12-15T01:16:49.041759,False
+codeforces_2293E,codeforces,2293E,Subsegment Inversion,https://codeforces.com/problemset/problem/2293/E,bitmasks|divide and conquer|hashing|meet-in-the-middle,,,365.0,2293,2026-12-15T01:16:49.041760,False
+codeforces_2293D,codeforces,2293D,Weight of All Permutations,https://codeforces.com/problemset/problem/2293/D,combinatorics|math,,,2721.0,2293,2026-12-15T01:16:49.041762,False
+codeforces_2293C,codeforces,2293C,Suitable Pairs,https://codeforces.com/problemset/problem/2293/C,data structures|math,,,5646.0,2293,2026-12-15T01:16:49.041765,False
+codeforces_2293B,codeforces,2293B,Divisibility and XOR,https://codeforces.com/problemset/problem/2293/B,bitmasks|constructive algorithms,,,7365.0,2293,2026-12-15T01:16:49.041767,False
+codeforces_2293A,codeforces,2293A,Sticky Key,https://codeforces.com/problemset/problem/2293/A,implementation|strings,,,10563.0,2293,2026-12-15T01:16:49.041768,False
+codeforces_2282J,codeforces,2282J,Shifting Points,https://codeforces.com/problemset/problem/2282/J,*special,,,23.0,2282,2026-12-15T01:16:49.041862,False
+codeforces_2282I,codeforces,2282I,Devices on a Circle,https://codeforces.com/problemset/problem/2282/I,*special,,,23.0,2282,2026-12-15T01:16:49.041863,False
+codeforces_2282H,codeforces,2282H,Minimum Initial String,https://codeforces.com/problemset/problem/2282/H,*special,,,25.0,2282,2026-12-15T01:16:49.041864,False
+codeforces_2282G,codeforces,2282G,Exam Preparation,https://codeforces.com/problemset/problem/2282/G,*special|greedy|two pointers,,,52.0,2282,2026-12-15T01:16:49.041865,False
+codeforces_2282F,codeforces,2282F,Beacons,https://codeforces.com/problemset/problem/2282/F,*special|dp|greedy,,,92.0,2282,2026-12-15T01:16:49.041866,False
+codeforces_2282E,codeforces,2282E,Semester,https://codeforces.com/problemset/problem/2282/E,*special|binary search|data structures|dp,,,147.0,2282,2026-12-15T01:16:49.041868,False
+codeforces_2282D,codeforces,2282D,Exchange Log,https://codeforces.com/problemset/problem/2282/D,*special|constructive algorithms,,,163.0,2282,2026-12-15T01:16:49.041869,False
+codeforces_2282C,codeforces,2282C,White Regions,https://codeforces.com/problemset/problem/2282/C,*special|greedy|implementation,,,236.0,2282,2026-12-15T01:16:49.041870,False
+codeforces_2282B,codeforces,2282B,Subscription Extensions,https://codeforces.com/problemset/problem/2282/B,*special|implementation,,,327.0,2282,2026-12-15T01:16:49.041874,False
+codeforces_2282A,codeforces,2282A,Nearest Exit,https://codeforces.com/problemset/problem/2282/A,*special|implementation,,,706.0,2282,2026-12-15T01:16:49.041875,False
+atcoder_abc488_a,atcoder,abc488_a,A. AB,https://atcoder.jp/contests/abc488/tasks/abc488_a,constructive algorithms|greedy|sortings|strings,,,,abc488,2026-12-15T01:16:50.098752,True
+atcoder_abc488_b,atcoder,abc488_b,B. Abstract,https://atcoder.jp/contests/abc488/tasks/abc488_b,,,,,abc488,2026-12-15T01:16:50.098752,True
+atcoder_abc488_c,atcoder,abc488_c,C. Swap to Gather 2,https://atcoder.jp/contests/abc488/tasks/abc488_c,greedy|constructive algorithms|data structures|sortings,,,,abc488,2026-12-15T01:16:50.098755,True
+atcoder_abc488_d,atcoder,abc488_d,D. Moving Rooms,https://atcoder.jp/contests/abc488/tasks/abc488_d,,,,,abc488,2026-12-15T01:16:50.098756,True
+atcoder_abc488_e,atcoder,abc488_e,E. High Average Segments,https://atcoder.jp/contests/abc488/tasks/abc488_e,,,,,abc488,2026-12-15T01:16:50.098757,True
+atcoder_abc488_f,atcoder,abc488_f,F. Visible Numbers,https://atcoder.jp/contests/abc488/tasks/abc488_f,,,,,abc488,2026-12-15T01:16:50.098758,True
+atcoder_abc488_g,atcoder,abc488_g,G. Simple Math ?,https://atcoder.jp/contests/abc488/tasks/abc488_g,,,,,abc488,2026-12-15T01:16:50.098759,True
+atcoder_agc080_a,atcoder,agc080_a,A. Add 2^i to 2^i Integers,https://atcoder.jp/contests/agc080/tasks/agc080_a,,,,,agc080,2026-12-15T01:16:50.099468,True
+atcoder_agc080_b,atcoder,agc080_b,B. Equally Binary Tree,https://atcoder.jp/contests/agc080/tasks/agc080_b,trees,,,,agc080,2026-12-15T01:16:50.099470,True
+atcoder_agc080_c,atcoder,agc080_c,C. Record Swap,https://atcoder.jp/contests/agc080/tasks/agc080_c,,,,,agc080,2026-12-15T01:16:50.099471,True
+atcoder_agc080_d,atcoder,agc080_d,D. Paint Cross,https://atcoder.jp/contests/agc080/tasks/agc080_d,,,,,agc080,2026-12-15T01:16:50.099471,True
+atcoder_agc080_e,atcoder,agc080_e,E. Unfair Game on Tree,https://atcoder.jp/contests/agc080/tasks/agc080_e,trees|games,,,,agc080,2026-12-15T01:16:50.099475,True
+atcoder_awc0217_a,atcoder,awc0217_a,A. Trial Session Assistant,https://atcoder.jp/contests/awc0217/tasks/awc0217_a,,,,161.0,awc0217,2026-12-15T01:16:50.103072,True
+atcoder_awc0217_b,atcoder,awc0217_b,B. Full Table,https://atcoder.jp/contests/awc0217/tasks/awc0217_b,math|greedy|constructive algorithms,,,145.0,awc0217,2026-12-15T01:16:50.103073,True
+atcoder_awc0217_c,atcoder,awc0217_c,C. Mountain Traverse,https://atcoder.jp/contests/awc0217/tasks/awc0217_c,,,,139.0,awc0217,2026-12-15T01:16:50.103074,True
+atcoder_awc0217_d,atcoder,awc0217_d,D. A Short Trip with Few Downhill Slopes,https://atcoder.jp/contests/awc0217/tasks/awc0217_d,,,,110.0,awc0217,2026-12-15T01:16:50.103077,True
+atcoder_awc0217_e,atcoder,awc0217_e,E. A Path Through Two Mountain Peaks,https://atcoder.jp/contests/awc0217/tasks/awc0217_e,,,,33.0,awc0217,2026-12-15T01:16:50.103078,True
+atcoder_awc0218_a,atcoder,awc0218_a,A. Contract Expiry,https://atcoder.jp/contests/awc0218/tasks/awc0218_a,,,,188.0,awc0218,2026-12-15T01:16:50.103079,True
+atcoder_awc0218_b,atcoder,awc0218_b,B. A Rod with One Weight Removed,https://atcoder.jp/contests/awc0218/tasks/awc0218_b,,,,137.0,awc0218,2026-12-15T01:16:50.103080,True
+atcoder_awc0218_c,atcoder,awc0218_c,C. Levee Reinforcement,https://atcoder.jp/contests/awc0218/tasks/awc0218_c,,,,130.0,awc0218,2026-12-15T01:16:50.103083,True
+atcoder_awc0218_d,atcoder,awc0218_d,D. Rectangular Frames Placed on a Perforated Board,https://atcoder.jp/contests/awc0218/tasks/awc0218_d,,,,78.0,awc0218,2026-12-15T01:16:50.103084,True
+atcoder_awc0218_e,atcoder,awc0218_e,E. Retrieving from Nested Boxes,https://atcoder.jp/contests/awc0218/tasks/awc0218_e,,,,63.0,awc0218,2026-12-15T01:16:50.103085,True
+atcoder_awc0219_a,atcoder,awc0219_a,A. Tuition Discount,https://atcoder.jp/contests/awc0219/tasks/awc0219_a,,,,145.0,awc0219,2026-12-15T01:16:50.103086,True
+atcoder_awc0219_b,atcoder,awc0219_b,B. Align the Top Faces of the Dice in Order,https://atcoder.jp/contests/awc0219/tasks/awc0219_b,,,,123.0,awc0219,2026-12-15T01:16:50.103089,True
+atcoder_awc0219_c,atcoder,awc0219_c,C. Wi-Fi Signal,https://atcoder.jp/contests/awc0219/tasks/awc0219_c,,,,113.0,awc0219,2026-12-15T01:16:50.103090,True
+atcoder_awc0219_d,atcoder,awc0219_d,D. Removal Method Without Overlapping Numbers,https://atcoder.jp/contests/awc0219/tasks/awc0219_d,,,,72.0,awc0219,2026-12-15T01:16:50.103091,True
+atcoder_awc0219_e,atcoder,awc0219_e,E. Specimen Testing in Two Rooms,https://atcoder.jp/contests/awc0219/tasks/awc0219_e,,,,55.0,awc0219,2026-12-15T01:16:50.103092,True
+atcoder_awc0220_a,atcoder,awc0220_a,A. Returning from the Mountain,https://atcoder.jp/contests/awc0220/tasks/awc0220_a,,,,,awc0220,2026-12-15T01:16:50.103094,True
+atcoder_awc0220_b,atcoder,awc0220_b,B. Lighting Records and the Broken Light Bulb,https://atcoder.jp/contests/awc0220/tasks/awc0220_b,,,,,awc0220,2026-12-15T01:16:50.103094,True
+atcoder_awc0220_c,atcoder,awc0220_c,C. Tower Conquest,https://atcoder.jp/contests/awc0220/tasks/awc0220_c,binary search|brute force|data structures,,,,awc0220,2026-12-15T01:16:50.103095,True
+atcoder_awc0220_d,atcoder,awc0220_d,D. Delivery District Chosen by Lottery,https://atcoder.jp/contests/awc0220/tasks/awc0220_d,,,,,awc0220,2026-12-15T01:16:50.103096,True
+atcoder_awc0220_e,atcoder,awc0220_e,E. Reversing Cards in Groups of Four,https://atcoder.jp/contests/awc0220/tasks/awc0220_e,,,,,awc0220,2026-12-15T01:16:50.103097,True
+atcoder_awc0221_a,atcoder,awc0221_a,A. Little Sister's Cipher,https://atcoder.jp/contests/awc0221/tasks/awc0221_a,,,,,awc0221,2026-12-15T01:16:50.103098,True
+atcoder_awc0221_b,atcoder,awc0221_b,B. Germination Rate of Two Groups Combined,https://atcoder.jp/contests/awc0221/tasks/awc0221_b,,,,,awc0221,2026-12-15T01:16:50.103100,True
+atcoder_awc0221_c,atcoder,awc0221_c,C. Completing All Books,https://atcoder.jp/contests/awc0221/tasks/awc0221_c,,,,,awc0221,2026-12-15T01:16:50.103101,True
+atcoder_awc0221_d,atcoder,awc0221_d,D. Two-Stage Amplifier of Cubic Gain,https://atcoder.jp/contests/awc0221/tasks/awc0221_d,,,,,awc0221,2026-12-15T01:16:50.103102,True
+atcoder_awc0221_e,atcoder,awc0221_e,E. Organizing the Playlist,https://atcoder.jp/contests/awc0221/tasks/awc0221_e,data structures|sortings,,,,awc0221,2026-12-15T01:16:50.103103,True
+atcoder_future_contest_2027_final_a,atcoder,future_contest_2027_final_a,A. Sorting on Rails,https://atcoder.jp/contests/future-contest-2027-final/tasks/future_contest_2027_final_a,,,,,future-contest-2027-final,2026-12-15T01:16:50.104544,True
