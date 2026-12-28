@@ -28377,3 +28377,84 @@ atcoder_awc0225_b,atcoder,awc0225_b,B. Transferring from Container to Container,
 atcoder_awc0225_c,atcoder,awc0225_c,C. Rotating Number Dial,https://atcoder.jp/contests/awc0225/tasks/awc0225_c,,,,,awc0225,2026-12-21T14:48:58.647595,True
 atcoder_awc0225_d,atcoder,awc0225_d,D. Cables Fitting on a Circular Mat,https://atcoder.jp/contests/awc0225/tasks/awc0225_d,,,,,awc0225,2026-12-21T14:48:58.647596,True
 atcoder_awc0225_e,atcoder,awc0225_e,E. Installing Street Lights,https://atcoder.jp/contests/awc0225/tasks/awc0225_e,,,,,awc0225,2026-12-21T14:48:58.647600,True
+codeforces_2305H,codeforces,2305H,Tool Rental,https://codeforces.com/problemset/problem/2305/H,bitmasks|combinatorics|dp|greedy,,,562.0,2305,2026-12-28T16:07:10.996911,False
+codeforces_2305G2,codeforces,2305G2,Leaf Fall and a Bird (Hard Version),https://codeforces.com/problemset/problem/2305/G2,dfs and similar|dp|greedy|trees,,,1634.0,2305,2026-12-28T16:07:10.996932,False
+codeforces_2305G1,codeforces,2305G1,Leaf Fall and a Bird (Easy Version),https://codeforces.com/problemset/problem/2305/G1,dfs and similar|dp|greedy|trees,,,2128.0,2305,2026-12-28T16:07:10.996935,False
+codeforces_2305F,codeforces,2305F,Tour Guides,https://codeforces.com/problemset/problem/2305/F,data structures|dp|greedy|two pointers,,,3130.0,2305,2026-12-28T16:07:10.996937,False
+codeforces_2305E,codeforces,2305E,No Trace,https://codeforces.com/problemset/problem/2305/E,combinatorics|data structures|greedy|hashing|math|sortings,,,4891.0,2305,2026-12-28T16:07:10.996939,False
+codeforces_2305D,codeforces,2305D,Separate Lily Pads,https://codeforces.com/problemset/problem/2305/D,bitmasks|data structures|greedy,,,6181.0,2305,2026-12-28T16:07:10.996941,False
+codeforces_2305C,codeforces,2305C,Who Clapped?,https://codeforces.com/problemset/problem/2305/C,constructive algorithms|greedy|implementation|math,,,9908.0,2305,2026-12-28T16:07:10.996945,False
+codeforces_2305B,codeforces,2305B,Stable Wall,https://codeforces.com/problemset/problem/2305/B,bitmasks|brute force|greedy|implementation|sortings,,,12899.0,2305,2026-12-28T16:07:10.996951,False
+codeforces_2305A,codeforces,2305A,Quiet-Hour Alarm,https://codeforces.com/problemset/problem/2305/A,brute force|implementation,,,17103.0,2305,2026-12-28T16:07:10.996954,False
+codeforces_2304G1,codeforces,2304G1,"Second Derivative (Permutation, Small Constraints)",https://codeforces.com/problemset/problem/2304/G1,brute force|constructive algorithms|math,,,1113.0,2304,2026-12-28T16:07:10.996957,False
+codeforces_2304C,codeforces,2304C,Minimum Difference,https://codeforces.com/problemset/problem/2304/C,constructive algorithms|math,,,11575.0,2304,2026-12-28T16:07:10.996958,False
+codeforces_2304A,codeforces,2304A,Tired Knights,https://codeforces.com/problemset/problem/2304/A,greedy|implementation,,,15457.0,2304,2026-12-28T16:07:10.996960,False
+codeforces_2303D1,codeforces,2303D1,Monkey on Trees (Easy Version),https://codeforces.com/problemset/problem/2303/D1,data structures|dp|greedy,,,5284.0,2303,2026-12-28T16:07:10.996962,False
+codeforces_2303C,codeforces,2303C,One-Step Shuffle,https://codeforces.com/problemset/problem/2303/C,dp,,,6259.0,2303,2026-12-28T16:07:10.996963,False
+codeforces_2303A,codeforces,2303A,The Last Piece,https://codeforces.com/problemset/problem/2303/A,greedy|math|strings,,,16064.0,2303,2026-12-28T16:07:10.996965,False
+codeforces_2302H,codeforces,2302H,Scales Game,https://codeforces.com/problemset/problem/2302/H,data structures|dp|games|greedy,,,79.0,2302,2026-12-28T16:07:10.996966,False
+codeforces_2302G,codeforces,2302G,Reversing Tree Edges,https://codeforces.com/problemset/problem/2302/G,dp|sortings|trees,,,76.0,2302,2026-12-28T16:07:10.996968,False
+codeforces_2302F2,codeforces,2302F2,Unique Bid Auction (Hard Version),https://codeforces.com/problemset/problem/2302/F2,constructive algorithms|greedy|sortings,,,78.0,2302,2026-12-28T16:07:10.996969,False
+codeforces_2302F1,codeforces,2302F1,Unique Bid Auction (Easy Version),https://codeforces.com/problemset/problem/2302/F1,constructive algorithms|graph matchings,,,108.0,2302,2026-12-28T16:07:10.996971,False
+codeforces_2302E,codeforces,2302E,Acyclic to Acyclic,https://codeforces.com/problemset/problem/2302/E,constructive algorithms|dsu|flows|graphs|shortest paths|sortings,,,405.0,2302,2026-12-28T16:07:10.996972,False
+codeforces_2302D2,codeforces,2302D2,Second Derivative (Arbitrary Array),https://codeforces.com/problemset/problem/2302/D2,binary search|constructive algorithms|dp|geometry|math|sortings|ternary search,,,367.0,2302,2026-12-28T16:07:10.996973,False
+codeforces_2302D1,codeforces,2302D1,Second Derivative (Permutation),https://codeforces.com/problemset/problem/2302/D1,binary search|constructive algorithms|geometry|math|sortings|ternary search,,,1126.0,2302,2026-12-28T16:07:10.996975,False
+codeforces_2302C,codeforces,2302C,Respected Bosses,https://codeforces.com/problemset/problem/2302/C,constructive algorithms|dfs and similar|trees,,,795.0,2302,2026-12-28T16:07:10.996976,False
+codeforces_2302B,codeforces,2302B,Monkey on Trees (Hard Version),https://codeforces.com/problemset/problem/2302/B,dp|flows|graphs|greedy,,,2365.0,2302,2026-12-28T16:07:10.996977,False
+codeforces_2302A,codeforces,2302A,Ooowl,https://codeforces.com/problemset/problem/2302/A,binary search|greedy|strings,,,9803.0,2302,2026-12-28T16:07:10.996978,False
+codeforces_2300F,codeforces,2300F,Dead Explosion Permutation,https://codeforces.com/problemset/problem/2300/F,constructive algorithms|greedy|sortings|two pointers,,,207.0,2300,2026-12-28T16:07:10.996981,False
+codeforces_2300E,codeforces,2300E,Pochita the Rock!,https://codeforces.com/problemset/problem/2300/E,data structures|interactive|two pointers,,,1733.0,2300,2026-12-28T16:07:10.996983,False
+codeforces_2300D,codeforces,2300D,"As for Me, I Like Myself Very Much",https://codeforces.com/problemset/problem/2300/D,combinatorics|math|sortings,,,3851.0,2300,2026-12-28T16:07:10.996985,False
+codeforces_2300C,codeforces,2300C,Between Neighbors,https://codeforces.com/problemset/problem/2300/C,binary search|data structures|divide and conquer|implementation,,,5070.0,2300,2026-12-28T16:07:10.996987,False
+codeforces_2300B,codeforces,2300B,Fish Love Bottle,https://codeforces.com/problemset/problem/2300/B,games|greedy|math,,,8947.0,2300,2026-12-28T16:07:10.996988,False
+codeforces_2300A,codeforces,2300A,Blue Candies Only,https://codeforces.com/problemset/problem/2300/A,brute force|greedy|implementation,,,11563.0,2300,2026-12-28T16:07:10.996989,False
+atcoder_abc490_a,atcoder,abc490_a,A. Checkout for Merchandise,https://atcoder.jp/contests/abc490/tasks/abc490_a,,-805.0,800.0,8510.0,abc490,2026-12-28T16:07:11.257511,True
+atcoder_abc490_b,atcoder,abc490_b,B. Ring of Can Badges,https://atcoder.jp/contests/abc490/tasks/abc490_b,,-236.0,1034.8,7770.0,abc490,2026-12-28T16:07:11.257512,True
+atcoder_abc490_c,atcoder,abc490_c,C. Belt's Can Badge,https://atcoder.jp/contests/abc490/tasks/abc490_c,,582.0,1607.4,5605.0,abc490,2026-12-28T16:07:11.257513,True
+atcoder_abc490_d,atcoder,abc490_d,D. Colored Passage Seals,https://atcoder.jp/contests/abc490/tasks/abc490_d,,828.0,1779.6,4308.0,abc490,2026-12-28T16:07:11.257515,True
+atcoder_abc490_e,atcoder,abc490_e,"E. Buying in Bulk, Little by Little",https://atcoder.jp/contests/abc490/tasks/abc490_e,,1453.0,2217.1,2124.0,abc490,2026-12-28T16:07:11.257516,True
+atcoder_abc490_f,atcoder,abc490_f,F. Circular Lights,https://atcoder.jp/contests/abc490/tasks/abc490_f,,2144.0,2700.8,447.0,abc490,2026-12-28T16:07:11.257518,True
+atcoder_abc490_g,atcoder,abc490_g,G. Line of 8 Colors,https://atcoder.jp/contests/abc490/tasks/abc490_g,,2781.0,3146.7,91.0,abc490,2026-12-28T16:07:11.257519,True
+atcoder_agc081_a,atcoder,agc081_a,A. Periodic Canopy,https://atcoder.jp/contests/agc081/tasks/agc081_a,,2790.0,3153.0,56.0,agc081,2026-12-28T16:07:11.258095,True
+atcoder_agc081_b,atcoder,agc081_b,B. Simultaneous Reflection,https://atcoder.jp/contests/agc081/tasks/agc081_b,math,2641.0,3048.7,62.0,agc081,2026-12-28T16:07:11.258096,True
+atcoder_agc081_c,atcoder,agc081_c,C. Bounded Flip,https://atcoder.jp/contests/agc081/tasks/agc081_c,,3521.0,3500.0,17.0,agc081,2026-12-28T16:07:11.258097,True
+atcoder_agc081_d,atcoder,agc081_d,D. Det Grid,https://atcoder.jp/contests/agc081/tasks/agc081_d,,3341.0,3500.0,19.0,agc081,2026-12-28T16:07:11.258098,True
+atcoder_agc081_e,atcoder,agc081_e,E. Permutations on Tree,https://atcoder.jp/contests/agc081/tasks/agc081_e,dfs and similar|trees|dp,,,4.0,agc081,2026-12-28T16:07:11.258099,True
+atcoder_agc081_f,atcoder,agc081_f,F. Height of Cartesian Tree,https://atcoder.jp/contests/agc081/tasks/agc081_f,graphs|greedy|shortest paths|trees,,,5.0,agc081,2026-12-28T16:07:11.258099,True
+atcoder_ahc076_a,atcoder,ahc076_a,A. Santa's Misdelivery,https://atcoder.jp/contests/ahc076/tasks/ahc076_a,,3817.0,3500.0,423.0,ahc076,2026-12-28T16:07:11.258203,True
+atcoder_awc0226_a,atcoder,awc0226_a,A. Person Who Can Receive the Package,https://atcoder.jp/contests/awc0226/tasks/awc0226_a,,,,172.0,awc0226,2026-12-28T16:07:11.261092,True
+atcoder_awc0226_b,atcoder,awc0226_b,B. Password Strength Check,https://atcoder.jp/contests/awc0226/tasks/awc0226_b,implementation|strings,,,153.0,awc0226,2026-12-28T16:07:11.261094,True
+atcoder_awc0226_c,atcoder,awc0226_c,C. Rewashing the Paint Palette,https://atcoder.jp/contests/awc0226/tasks/awc0226_c,,,,129.0,awc0226,2026-12-28T16:07:11.261095,True
+atcoder_awc0226_d,atcoder,awc0226_d,D. Two Light-Blocking Tapes,https://atcoder.jp/contests/awc0226/tasks/awc0226_d,,,,80.0,awc0226,2026-12-28T16:07:11.261096,True
+atcoder_awc0226_e,atcoder,awc0226_e,E. Pipes Connecting Inspection Hatches of Circular Tanks,https://atcoder.jp/contests/awc0226/tasks/awc0226_e,,,,65.0,awc0226,2026-12-28T16:07:11.261100,True
+atcoder_awc0227_a,atcoder,awc0227_a,A. Depth of Seabed Exploration,https://atcoder.jp/contests/awc0227/tasks/awc0227_a,,,,171.0,awc0227,2026-12-28T16:07:11.261101,True
+atcoder_awc0227_b,atcoder,awc0227_b,B. Files with the Specified Extension,https://atcoder.jp/contests/awc0227/tasks/awc0227_b,,,,147.0,awc0227,2026-12-28T16:07:11.261101,True
+atcoder_awc0227_c,atcoder,awc0227_c,C. Plant Moisture Management,https://atcoder.jp/contests/awc0227/tasks/awc0227_c,,,,137.0,awc0227,2026-12-28T16:07:11.261102,True
+atcoder_awc0227_d,atcoder,awc0227_d,D. The Origin Aligned Only Once,https://atcoder.jp/contests/awc0227/tasks/awc0227_d,,,,106.0,awc0227,2026-12-28T16:07:11.261103,True
+atcoder_awc0227_e,atcoder,awc0227_e,E. Section Containing Two Exhibition Rooms,https://atcoder.jp/contests/awc0227/tasks/awc0227_e,,,,64.0,awc0227,2026-12-28T16:07:11.261104,True
+atcoder_awc0228_a,atcoder,awc0228_a,A. Vote Margin of the Resolution,https://atcoder.jp/contests/awc0228/tasks/awc0228_a,,,,180.0,awc0228,2026-12-28T16:07:11.261105,True
+atcoder_awc0228_b,atcoder,awc0228_b,B. Scrolling Electric Bulletin Board,https://atcoder.jp/contests/awc0228/tasks/awc0228_b,,,,150.0,awc0228,2026-12-28T16:07:11.261105,True
+atcoder_awc0228_c,atcoder,awc0228_c,C. Assigning Delivery Areas to Couriers,https://atcoder.jp/contests/awc0228/tasks/awc0228_c,,,,138.0,awc0228,2026-12-28T16:07:11.261108,True
+atcoder_awc0228_d,atcoder,awc0228_d,D. Number of Laser Activations in Laser Machining,https://atcoder.jp/contests/awc0228/tasks/awc0228_d,,,,87.0,awc0228,2026-12-28T16:07:11.261108,True
+atcoder_awc0228_e,atcoder,awc0228_e,E. Grid Paper Painted with Horizontal and Vertical Stripes,https://atcoder.jp/contests/awc0228/tasks/awc0228_e,,,,57.0,awc0228,2026-12-28T16:07:11.261109,True
+atcoder_awc0229_a,atcoder,awc0229_a,A. Bulk Shopping,https://atcoder.jp/contests/awc0229/tasks/awc0229_a,,,,152.0,awc0229,2026-12-28T16:07:11.261110,True
+atcoder_awc0229_b,atcoder,awc0229_b,B. Marked Paper Tape,https://atcoder.jp/contests/awc0229/tasks/awc0229_b,greedy|sortings,,,132.0,awc0229,2026-12-28T16:07:11.261111,True
+atcoder_awc0229_c,atcoder,awc0229_c,C. Delivery Person's Tour Plan,https://atcoder.jp/contests/awc0229/tasks/awc0229_c,,,,124.0,awc0229,2026-12-28T16:07:11.261112,True
+atcoder_awc0229_d,atcoder,awc0229_d,D. Plating Plan from Both Ends,https://atcoder.jp/contests/awc0229/tasks/awc0229_d,,,,47.0,awc0229,2026-12-28T16:07:11.261112,True
+atcoder_awc0229_e,atcoder,awc0229_e,E. Ranging Records from Two Stations,https://atcoder.jp/contests/awc0229/tasks/awc0229_e,,,,48.0,awc0229,2026-12-28T16:07:11.261113,True
+atcoder_awc0230_a,atcoder,awc0230_a,A. File Appending,https://atcoder.jp/contests/awc0230/tasks/awc0230_a,,,,189.0,awc0230,2026-12-28T16:07:11.261114,True
+atcoder_awc0230_b,atcoder,awc0230_b,B. Tempura Selection,https://atcoder.jp/contests/awc0230/tasks/awc0230_b,,,,169.0,awc0230,2026-12-28T16:07:11.261114,True
+atcoder_awc0230_c,atcoder,awc0230_c,C. Sticker Exchange Meeting,https://atcoder.jp/contests/awc0230/tasks/awc0230_c,,,,159.0,awc0230,2026-12-28T16:07:11.261115,True
+atcoder_awc0230_d,atcoder,awc0230_d,D. Number of Times to Switch the End to Take From,https://atcoder.jp/contests/awc0230/tasks/awc0230_d,,,,95.0,awc0230,2026-12-28T16:07:11.261116,True
+atcoder_awc0230_e,atcoder,awc0230_e,E. Alternating Steps,https://atcoder.jp/contests/awc0230/tasks/awc0230_e,,,,48.0,awc0230,2026-12-28T16:07:11.261117,True
+atcoder_awc0231_a,atcoder,awc0231_a,A. Bicycle Parking Fees,https://atcoder.jp/contests/awc0231/tasks/awc0231_a,,,,142.0,awc0231,2026-12-28T16:07:11.261117,True
+atcoder_awc0231_b,atcoder,awc0231_b,B. Typing with One Hand at a Time,https://atcoder.jp/contests/awc0231/tasks/awc0231_b,,,,124.0,awc0231,2026-12-28T16:07:11.261118,True
+atcoder_awc0231_c,atcoder,awc0231_c,C. Mail Delivery,https://atcoder.jp/contests/awc0231/tasks/awc0231_c,data structures|divide and conquer|greedy,,,111.0,awc0231,2026-12-28T16:07:11.261119,True
+atcoder_awc0231_d,atcoder,awc0231_d,D. Height Matching of a Two-Tier Display Shelf,https://atcoder.jp/contests/awc0231/tasks/awc0231_d,,,,93.0,awc0231,2026-12-28T16:07:11.261119,True
+atcoder_awc0231_e,atcoder,awc0231_e,E. Bracket Intervals with Specified Depth,https://atcoder.jp/contests/awc0231/tasks/awc0231_e,,,,50.0,awc0231,2026-12-28T16:07:11.261120,True
+atcoder_xmascon26_a,atcoder,xmascon26_a,A. Additive Folding,https://atcoder.jp/contests/xmascon26/tasks/xmascon26_a,,,,69.0,xmascon26,2026-12-28T16:07:11.266598,True
+atcoder_xmascon26_b,atcoder,xmascon26_b,B. Balancing Carrots,https://atcoder.jp/contests/xmascon26/tasks/xmascon26_b,,,,104.0,xmascon26,2026-12-28T16:07:11.266599,True
+atcoder_xmascon26_c,atcoder,xmascon26_c,C. Colored XOR,https://atcoder.jp/contests/xmascon26/tasks/xmascon26_c,bitmasks,,,21.0,xmascon26,2026-12-28T16:07:11.266600,True
+atcoder_xmascon26_d,atcoder,xmascon26_d,D. Distant Pairs,https://atcoder.jp/contests/xmascon26/tasks/xmascon26_d,,,,7.0,xmascon26,2026-12-28T16:07:11.266600,True
+atcoder_xmascon26_e,atcoder,xmascon26_e,E. Entry Query,https://atcoder.jp/contests/xmascon26/tasks/xmascon26_e,,,,3.0,xmascon26,2026-12-28T16:07:11.266601,True
+atcoder_xmascon26_f,atcoder,xmascon26_f,F. Flow-Equivalent Tree,https://atcoder.jp/contests/xmascon26/tasks/xmascon26_f,,,,12.0,xmascon26,2026-12-28T16:07:11.266602,True
